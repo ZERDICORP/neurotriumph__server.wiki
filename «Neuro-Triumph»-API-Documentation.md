@@ -22,13 +22,13 @@
 
 ## 🟢 GET | Get neural networks
 
-`/user/neuralnetworks/<page>`  
-`/neuralnetworks/<page>`
+`/user/nn/<page:int>`  
+`/nn/<page:int>`
 ```
 # Response
 {
   "status": <int>,
-  "neuralnetworks": [
+  "nn": [
     {
       "id": <int>,
       "coeff": <int>,
@@ -40,12 +40,12 @@
 
 ## 🟢 GET | Get neural network
 
-`/neuralnetwork/<id>`
+`/nn/<id:int>`
 ```
 # Response
 {
   "status": <int>,
-  "neuralnetwork": {
+  "nn": {
     "name": <string>,
     "coeff": <int>,
     "api_root": <string>,
@@ -56,13 +56,15 @@
 }
 ```
 
-## 🟡 POST | ...
+## 🟡 POST | Register
 
-`/`
+`/register`
 ```
 # Request
 {
-  ...
+  "nickname": <string>,
+  "email": <string>,
+  "password": <string>
 }
 
 # Response
@@ -71,13 +73,62 @@
 }
 ```
 
-## 🔵 PUT | ...
+## 🟡 POST | Sign In
 
-`/`
+`/nn`
 ```
 # Request
 {
-  ...
+  "login": <string>,
+  "password": <string>
+}
+
+# Response
+{
+  "status": <int>,
+  "token": <string>,
+  "uid": <string>
+}
+```
+
+## 🟡 POST | Create neural network
+
+`/nn`
+```
+# Request
+{
+  "name": <string>,
+  "api_root": <string>
+}
+
+# Response
+{
+  "status": <int>,
+  "id": <int>
+}
+```
+
+## 🔵 PUT | Confirmation events
+
+`/user/confirm/<token:string>`  
+`/user/delete/confirm/<token:string>`  
+`/user/password_update/confirm/<token:string>`  
+`/user/email_update/confirm/<token:string>`
+```
+# Response
+{
+  "status": <int>
+}
+```
+
+## 🔵 PUT | Update user
+
+`/user/password`
+```
+# Request
+{
+  "password": <string>,
+  "new_password": <string>
 }
 
 # Response
@@ -86,15 +137,56 @@
 }
 ```
 
-## 🔴 DELETE | ...
+## 🔵 PUT | Update email
 
-`/`
+`/user/email`
 ```
 # Request
 {
-  ...
+  "password": <string>,
+  "new_email": <string>
 }
 
+# Response
+{
+  "status": <int>
+}
+```
+
+## 🔵 PUT | Update NN name
+
+`/nn/<id:int>/name/<new_name:string>`
+```
+# Response
+{
+  "status": <int>
+}
+```
+
+## 🔵 PUT | Update NN active state
+
+`/nn/<id:int>/toggle_activity`
+```
+# Response
+{
+  "status": <int>
+}
+```
+
+## 🔴 DELETE | Delete account
+
+`/user/<password:string>`
+```
+# Response
+{
+  "status": <int>
+}
+```
+
+## 🔴 DELETE | Delete NN
+
+`/nn/<id:int>`
+```
 # Response
 {
   "status": <int>
