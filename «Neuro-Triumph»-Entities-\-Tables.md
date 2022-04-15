@@ -1,15 +1,15 @@
-## :busts_in_silhouette: User ~ _users_
+## :busts_in_silhouette: User ~ _user_
 ```
 id BIGINT NOT NULL UNIQUE AUTO_INCREMENT,
 email VARCHAR(320) NOT NULL UNIQUE,
 password_hash VARCHAR(64) NOT NULL,
-confirmed BOOLEAN NOT NULL DEFAULT false
+confirmed TINYINY(1) NOT NULL DEFAULT 0
 ```
 
-## :computer: NeuralNetwork ~ _neuralnetworks_
+## :computer: NeuralNetwork ~ _neuralnetwork_
 ```
 id BIGINT NOT NULL UNIQUE AUTO_INCREMENT,
 name VARCHAR(255) NOT NULL UNIQUE,
 api_root VARCHAR(2048) NOT NULL,
-active BOOLEAN NOT NULL DEFAULT true
+active TINYINY(1) NOT NULL DEFAULT 1
 ```
