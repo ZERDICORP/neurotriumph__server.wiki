@@ -9,8 +9,10 @@ confirmed TINYINY(1) NOT NULL DEFAULT 0
 ## :computer: NeuralNetwork ~ _neuralnetwork_
 ```
 id BIGINT NOT NULL UNIQUE AUTO_INCREMENT,
-name VARCHAR(255) NOT NULL UNIQUE,
+owner_id BIGINT NOT NULL,
+name VARCHAR(255) NOT NULL,
 api_root VARCHAR(2048) NOT NULL,
 api_secret VARCHAR(255) NOT NULL,
-active TINYINY(1) NOT NULL DEFAULT 1
+active TINYINY(1) NOT NULL DEFAULT 1,
+PRIMARY KEY (owner_id, name)
 ```
