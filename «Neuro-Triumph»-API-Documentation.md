@@ -98,7 +98,8 @@
 # Request
 {
   "name": <string>,
-  "api_root": <string>
+  "api_root": <string>,
+  "api_secret": <string>
 }
 
 # Response
