@@ -13,10 +13,7 @@
 ```
 # Response
 {
-  "status": <int>,
-  "user": {
-    "email": <string>
-  }
+  "email": <string>
 }
 ```
 
@@ -26,16 +23,13 @@
 `/nn/<page:int>`
 ```
 # Response
-{
-  "status": <int>,
-  "nn": [
-    {
-      "id": <int>,
-      "coeff": <int>,
-      "name": <string>
-    }
-  ]
-}
+[
+  {
+    "id": <int>,
+    "coeff": <int>,
+    "name": <string>
+  }
+]
 ```
 
 ## 🟢 GET | Get neural network
@@ -44,15 +38,13 @@
 ```
 # Response
 {
-  "status": <int>,
-  "nn": {
-    "name": <string>,
-    "coeff": <int>,
-    "api_root": <string>,
-    "active": <boolean>,
-    "tests_passed": <int>,
-    "tests_failed": <int>
-  }
+  "name": <string>,
+  "coeff": <int>,
+  "api_root": <string>,
+  "api_secret": <string>,
+  "active": <boolean>,
+  "tests_passed": <int>,
+  "tests_failed": <int>
 }
 ```
 
@@ -62,14 +54,8 @@
 ```
 # Request
 {
-  "nickname": <string>,
   "email": <string>,
   "password": <string>
-}
-
-# Response
-{
-  "status": <int>
 }
 ```
 
@@ -85,7 +71,6 @@
 
 # Response
 {
-  "status": <int>,
   "token": <string>,
   "uid": <string>
 }
@@ -104,21 +89,20 @@
 
 # Response
 {
-  "status": <int>,
   "id": <int>
 }
 ```
 
 ## 🔵 PUT | Confirmation events
 
-`/user/confirm/<token:string>`  
-`/user/delete/confirm/<token:string>`  
-`/user/password_update/confirm/<token:string>`  
-`/user/email_update/confirm/<token:string>`
+`/user/confirm`  
+`/user/delete/confirm`  
+`/user/password_update/confirm`  
+`/user/email_update/confirm`
 ```
-# Response
+# Request
 {
-  "status": <int>
+  "token": <string>
 }
 ```
 
@@ -131,11 +115,6 @@
   "password": <string>,
   "new_password": <string>
 }
-
-# Response
-{
-  "status": <int>
-}
 ```
 
 ## 🔵 PUT | Update email
@@ -147,49 +126,45 @@
   "password": <string>,
   "new_email": <string>
 }
-
-# Response
-{
-  "status": <int>
-}
 ```
 
 ## 🔵 PUT | Update NN name
 
-`/nn/<id:int>/name/<new_name:string>`
+`/nn/name`
 ```
-# Response
+# Request
 {
-  "status": <int>
+  "id": <int>,
+  "new_name": <string>
 }
 ```
 
 ## 🔵 PUT | Update NN active state
 
-`/nn/<id:int>/toggle_activity`
+`/nn/toggle_activity`
 ```
-# Response
+# Request
 {
-  "status": <int>
+  "id": <int>
 }
 ```
 
 ## 🔴 DELETE | Delete account
 
-`/user/<password:string>`
+`/user`
 ```
-# Response
+# Request
 {
-  "status": <int>
+  "password": <string>
 }
 ```
 
 ## 🔴 DELETE | Delete NN
 
-`/nn/<id:int>`
+`/nn`
 ```
-# Response
+# Request
 {
-  "status": <int>
+  "id": <int>
 }
 ```
