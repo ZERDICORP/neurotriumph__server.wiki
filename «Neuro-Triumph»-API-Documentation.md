@@ -139,6 +139,28 @@
 }
 ```
 
+## 🔵 PUT | Update NN API root
+
+`/nn/api_root`
+```
+# Request
+{
+  "id": <int>,
+  "new_api_root": <string>
+}
+```
+
+## 🔵 PUT | Update NN API secret
+
+`/nn/api_secret`
+```
+# Request
+{
+  "id": <int>,
+  "new_api_secret": <string>
+}
+```
+
 ## 🔵 PUT | Update NN active state
 
 `/nn/toggle_activity`
