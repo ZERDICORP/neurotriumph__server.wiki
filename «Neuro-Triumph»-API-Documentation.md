@@ -106,7 +106,7 @@
 }
 ```
 
-## 🔵 PUT | Update user
+## 🔵 PUT | Update user password
 
 `/user/password`
 ```
@@ -117,7 +117,7 @@
 }
 ```
 
-## 🔵 PUT | Update email
+## 🔵 PUT | Update user email
 
 `/user/email`
 ```
