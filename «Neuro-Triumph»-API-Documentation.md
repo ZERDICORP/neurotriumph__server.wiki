@@ -123,7 +123,7 @@
 
 ## 🔵 PUT | Update NN name
 
-`/nn/name`
+`/user/nn/name`
 ```
 # Request
 {
@@ -134,7 +134,7 @@
 
 ## 🔵 PUT | Update NN API root
 
-`/nn/api_root`
+`/user/nn/api_root`
 ```
 # Request
 {
@@ -145,7 +145,7 @@
 
 ## 🔵 PUT | Update NN API secret
 
-`/nn/api_secret`
+`/user/nn/api_secret`
 ```
 # Request
 {
@@ -156,7 +156,7 @@
 
 ## 🔵 PUT | Update NN active state
 
-`/nn/toggle_activity`
+`/user/nn/toggle_activity`
 ```
 # Request
 {
