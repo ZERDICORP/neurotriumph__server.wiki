@@ -1,12 +1,5 @@
 > Root: [http://188.187.188.37:8000/api/v1/](http://188.187.188.37:8000/api/v1/)
 
-# 🎭 Status List
-```
-0 | OK
-```
-
-# 🎯 Endpoints
-
 ## 🟢 GET | Get user
 
 `/user`
