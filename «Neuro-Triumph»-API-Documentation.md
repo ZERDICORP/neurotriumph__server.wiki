@@ -54,7 +54,7 @@
 
 ## 🟡 POST | Sign In
 
-`/nn`
+`/signin`
 ```
 # Request
 {
