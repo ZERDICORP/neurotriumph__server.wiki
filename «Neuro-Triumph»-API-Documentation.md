@@ -12,7 +12,7 @@
 
 ## 🟢 GET | Get neural networks
 
-`/user/nn/<page:int>`  
+`/user/nn/all/<page:int>`  
 `/nn/<page:int>`
 ```
 # Response
@@ -27,7 +27,7 @@
 
 ## 🟢 GET | Get neural network
 
-`/nn/<id:int>`
+`/user/nn/<id:int>`
 ```
 # Response
 {
