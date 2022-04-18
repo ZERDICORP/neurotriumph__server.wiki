@@ -7,7 +7,7 @@
 
 # 🎯 Endpoints
 
-## 🟢 GET    | Get user
+## 🟢 GET | Get user
 
 `/user`
 ```
@@ -17,7 +17,7 @@
 }
 ```
 
-## 🟢 GET    | Get neural networks
+## 🟢 GET | Get neural networks
 
 `/user/nn/<page:int>`  
 `/nn/<page:int>`
@@ -32,7 +32,7 @@
 ]
 ```
 
-## 🟢 GET    | Get neural network
+## 🟢 GET | Get neural network
 
 `/nn/<id:int>`
 ```
@@ -48,7 +48,7 @@
 }
 ```
 
-## 🟡 POST   | Register
+## 🟡 POST | Register
 
 `/register`
 ```
@@ -59,7 +59,7 @@
 }
 ```
 
-## 🟡 POST   | Sign In
+## 🟡 POST | Sign In
 
 `/nn`
 ```
@@ -76,7 +76,7 @@
 }
 ```
 
-## 🟡 POST   | Create neural network
+## 🟡 POST | Create neural network
 
 `/nn`
 ```
@@ -93,7 +93,7 @@
 }
 ```
 
-## 🔵 PUT    | Confirmation events
+## 🔵 PUT | Confirmation events
 
 `/user/confirm`  
 `/user/delete/confirm`  
@@ -106,7 +106,7 @@
 }
 ```
 
-## 🔵 PUT    | Update user password
+## 🔵 PUT | Update user password
 
 `/user/password`
 ```
@@ -117,7 +117,7 @@
 }
 ```
 
-## 🔵 PUT    | Update user email
+## 🔵 PUT | Update user email
 
 `/user/email`
 ```
@@ -128,7 +128,7 @@
 }
 ```
 
-## 🔵 PUT    | Update NN name
+## 🔵 PUT | Update NN name
 
 `/nn/name`
 ```
@@ -139,7 +139,7 @@
 }
 ```
 
-## 🔵 PUT    | Update NN API root
+## 🔵 PUT | Update NN API root
 
 `/nn/api_root`
 ```
@@ -150,7 +150,7 @@
 }
 ```
 
-## 🔵 PUT    | Update NN API secret
+## 🔵 PUT | Update NN API secret
 
 `/nn/api_secret`
 ```
@@ -161,7 +161,7 @@
 }
 ```
 
-## 🔵 PUT    | Update NN active state
+## 🔵 PUT | Update NN active state
 
 `/nn/toggle_activity`
 ```
