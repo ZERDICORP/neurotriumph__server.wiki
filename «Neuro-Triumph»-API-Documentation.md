@@ -52,20 +52,20 @@
 }
 ```
 
-## 🟡 POST | Sign In
+## 🟡 POST | Login
 
-`/signin`
+`/login`
 ```
 # Request
 {
-  "login": <string>,
+  "email": <string>,
   "password": <string>
 }
 
 # Response
 {
   "token": <string>,
-  "uid": <string>
+  "uid": <int>
 }
 ```
 
