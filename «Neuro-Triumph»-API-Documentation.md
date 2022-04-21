@@ -43,7 +43,7 @@
 
 ## 🟢 GET | Refresh token
 
-`/user/refresh_token`
+`/refresh_token`
 ```
 # Response
 {
