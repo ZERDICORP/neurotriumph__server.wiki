@@ -41,16 +41,6 @@
 }
 ```
 
-## 🟢 GET | Refresh token
-
-`/refresh_token`
-```
-# Response
-{
-  "token": <string>
-}
-```
-
 ## 🟡 POST | Register
 
 `/register`
