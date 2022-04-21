@@ -41,6 +41,16 @@
 }
 ```
 
+## 🟢 GET | Refresh token
+
+`/user/refresh_token`
+```
+# Response
+{
+  "token": <string>
+}
+```
+
 ## 🟡 POST | Register
 
 `/register`
