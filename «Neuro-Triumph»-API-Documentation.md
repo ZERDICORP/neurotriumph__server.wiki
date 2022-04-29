@@ -36,8 +36,7 @@
   "api_secret": <string>,
   "active": <boolean>,
   "tests_passed": <int>,
-  "tests_failed": <int>,
-  "coefficient": <int>
+  "tests_failed": <int>
 }
 ```
 
