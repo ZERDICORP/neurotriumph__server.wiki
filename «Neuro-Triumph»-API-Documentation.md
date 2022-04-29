@@ -153,7 +153,7 @@
 }
 ```
 
-## 🔵 PUT | Update NN active state
+## 🔵 PUT | Toogle NN active state
 
 `/user/nn/toggle_activity`
 ```
