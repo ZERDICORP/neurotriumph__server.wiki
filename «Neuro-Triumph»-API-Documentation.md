@@ -32,12 +32,12 @@
 # Response
 {
   "name": <string>,
-  "coeff": <int>,
   "api_root": <string>,
   "api_secret": <string>,
   "active": <boolean>,
   "tests_passed": <int>,
-  "tests_failed": <int>
+  "tests_failed": <int>,
+  "coefficient": <int>
 }
 ```
 
