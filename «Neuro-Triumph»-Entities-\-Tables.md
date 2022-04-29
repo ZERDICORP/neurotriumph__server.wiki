@@ -14,5 +14,7 @@ name VARCHAR(255) NOT NULL,
 api_root VARCHAR(2048) NOT NULL,
 api_secret VARCHAR(255) NOT NULL,
 active TINYINY(1) NOT NULL DEFAULT 1,
+tests_passed INT NOT NULL DEFAULT 0,
+tests_failed INT NOT NULL DEFAULT 0,
 PRIMARY KEY (owner_id, name)
 ```
