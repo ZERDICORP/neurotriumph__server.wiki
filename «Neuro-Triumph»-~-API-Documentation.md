@@ -10,15 +10,29 @@
 }
 ```
 
-## 🟢 GET | Get neural networks
+## 🟢 GET | Get user neural networks
 
 `/user/nn/all/<page:int>`  
-`/nn/<page:int>`
 ```
 # Response
 [
   {
     "id": <int>,
+    "coeff": <int>,
+    "name": <string>,
+    "invalid_api": <boolean>,
+    "active": <boolean>
+  }
+]
+```
+
+## 🟢 GET | Get neural networks
+
+`/nn/<page:int>`
+```
+# Response
+[
+  {
     "coeff": <int>,
     "name": <string>
   }
@@ -34,6 +48,7 @@
   "name": <string>,
   "api_root": <string>,
   "api_secret": <string>,
+  "invalid_api": <boolean>,
   "active": <boolean>,
   "tests_passed": <int>,
   "tests_failed": <int>
