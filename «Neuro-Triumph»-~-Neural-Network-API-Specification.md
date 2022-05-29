@@ -19,7 +19,7 @@ API-Secret: <your api secret>
 
 ### 🟡 POST | Reply to message
 
-> It is when sending a message to this endpoint that your **neural network** must process the message from the request and place its answer in the HTTP response.
+> This endpoint should receive the message from the HTTP request body, pass it to your **neural network**, and then put its response into the HTTP response body in **JSON format**.
 
 `/reply`
 ```
