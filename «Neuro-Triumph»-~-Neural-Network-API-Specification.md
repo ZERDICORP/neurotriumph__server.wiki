@@ -7,7 +7,7 @@ It is **your responsibility** to respond to this request in a specific format (t
 
 # API Secret 🔐
 
-To **protect** your API, you must also provide a password for your API.  
+To **protect your API**, you must also provide a password for your API.  
 It is specified when creating a neural network and is called "api secret".  
 When sending a request to your API, we will put it **in the header**:
 
